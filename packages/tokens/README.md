@@ -13,7 +13,7 @@ Design tokens for [Kata UI](../../README.md), authored in the [W3C Design Tokens
 
 Colors are defined in **OKLCH** (`scripts/generate-palette.mjs` generates the ramps). Semantic tokens only reference primitives, so a theme or a mode never repeats a raw value.
 
-> The TalkNote (violet) and UXR (teal) hues are placeholders until the real brand colors are set.
+> TalkNote uses a monochrome brand (neutral ramp). UXR uses violet; the exact hue will be tuned to its brand color.
 
 ## Outputs
 

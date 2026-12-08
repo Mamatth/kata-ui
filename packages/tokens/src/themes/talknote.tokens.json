@@ -3,40 +3,40 @@
   "color": {
     "brand": {
       "50": {
-        "$value": "{color.violet.50}"
+        "$value": "{color.neutral.50}"
       },
       "100": {
-        "$value": "{color.violet.100}"
+        "$value": "{color.neutral.100}"
       },
       "200": {
-        "$value": "{color.violet.200}"
+        "$value": "{color.neutral.200}"
       },
       "300": {
-        "$value": "{color.violet.300}"
+        "$value": "{color.neutral.300}"
       },
       "400": {
-        "$value": "{color.violet.400}"
+        "$value": "{color.neutral.400}"
       },
       "500": {
-        "$value": "{color.violet.500}"
+        "$value": "{color.neutral.500}"
       },
       "600": {
-        "$value": "{color.violet.600}"
+        "$value": "{color.neutral.600}"
       },
       "700": {
-        "$value": "{color.violet.700}"
+        "$value": "{color.neutral.700}"
       },
       "800": {
-        "$value": "{color.violet.800}"
+        "$value": "{color.neutral.800}"
       },
       "900": {
-        "$value": "{color.violet.900}"
+        "$value": "{color.neutral.900}"
       },
       "950": {
-        "$value": "{color.violet.950}"
+        "$value": "{color.neutral.950}"
       },
       "$type": "color",
-      "$description": "Thème TalkNote. Teinte provisoire : à remplacer par la couleur de marque réelle."
+      "$description": "Thème TalkNote : identité très neutre, la marque suit la rampe neutre (monochrome)."
     }
   }
 }

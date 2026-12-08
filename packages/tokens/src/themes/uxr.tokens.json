@@ -3,40 +3,40 @@
   "color": {
     "brand": {
       "50": {
-        "$value": "{color.teal.50}"
+        "$value": "{color.violet.50}"
       },
       "100": {
-        "$value": "{color.teal.100}"
+        "$value": "{color.violet.100}"
       },
       "200": {
-        "$value": "{color.teal.200}"
+        "$value": "{color.violet.200}"
       },
       "300": {
-        "$value": "{color.teal.300}"
+        "$value": "{color.violet.300}"
       },
       "400": {
-        "$value": "{color.teal.400}"
+        "$value": "{color.violet.400}"
       },
       "500": {
-        "$value": "{color.teal.500}"
+        "$value": "{color.violet.500}"
       },
       "600": {
-        "$value": "{color.teal.600}"
+        "$value": "{color.violet.600}"
       },
       "700": {
-        "$value": "{color.teal.700}"
+        "$value": "{color.violet.700}"
       },
       "800": {
-        "$value": "{color.teal.800}"
+        "$value": "{color.violet.800}"
       },
       "900": {
-        "$value": "{color.teal.900}"
+        "$value": "{color.violet.900}"
       },
       "950": {
-        "$value": "{color.teal.950}"
+        "$value": "{color.violet.950}"
       },
       "$type": "color",
-      "$description": "Thème UXR. Teinte provisoire : à remplacer par la couleur de marque réelle."
+      "$description": "Thème UXR : couleur principale violette. Teinte à affiner avec le code couleur exact."
     }
   }
 }
