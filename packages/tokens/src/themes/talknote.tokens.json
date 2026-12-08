@@ -1,0 +1,42 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "color": {
+    "brand": {
+      "50": {
+        "$value": "{color.violet.50}"
+      },
+      "100": {
+        "$value": "{color.violet.100}"
+      },
+      "200": {
+        "$value": "{color.violet.200}"
+      },
+      "300": {
+        "$value": "{color.violet.300}"
+      },
+      "400": {
+        "$value": "{color.violet.400}"
+      },
+      "500": {
+        "$value": "{color.violet.500}"
+      },
+      "600": {
+        "$value": "{color.violet.600}"
+      },
+      "700": {
+        "$value": "{color.violet.700}"
+      },
+      "800": {
+        "$value": "{color.violet.800}"
+      },
+      "900": {
+        "$value": "{color.violet.900}"
+      },
+      "950": {
+        "$value": "{color.violet.950}"
+      },
+      "$type": "color",
+      "$description": "Thème TalkNote. Teinte provisoire : à remplacer par la couleur de marque réelle."
+    }
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "color": {
+    "$type": "color",
+    "bg": {
+      "canvas": {
+        "$value": "{color.neutral.50}"
+      },
+      "surface": {
+        "$value": "{color.white}"
+      },
+      "subtle": {
+        "$value": "{color.neutral.100}"
+      },
+      "muted": {
+        "$value": "{color.neutral.200}"
+      },
+      "inverse": {
+        "$value": "{color.neutral.900}"
+      }
+    },
+    "text": {
+      "default": {
+        "$value": "{color.neutral.900}"
+      },
+      "muted": {
+        "$value": "{color.neutral.600}"
+      },
+      "inverse": {
+        "$value": "{color.white}"
+      },
+      "onAction": {
+        "$value": "{color.white}"
+      },
+      "link": {
+        "$value": "{color.brand.600}"
+      }
+    },
+    "border": {
+      "default": {
+        "$value": "{color.neutral.200}"
+      },
+      "strong": {
+        "$value": "{color.neutral.500}"
+      }
+    },
+    "action": {
+      "primary": {
+        "$value": "{color.brand.600}"
+      },
+      "primaryHover": {
+        "$value": "{color.brand.700}"
+      },
+      "primaryActive": {
+        "$value": "{color.brand.800}"
+      },
+      "secondary": {
+        "$value": "{color.neutral.100}"
+      },
+      "secondaryHover": {
+        "$value": "{color.neutral.200}"
+      }
+    },
+    "focus": {
+      "ring": {
+        "$value": "{color.brand.600}"
+      }
+    },
+    "status": {
+      "success": {
+        "fg": {
+          "$value": "{color.green.700}"
+        },
+        "bg": {
+          "$value": "{color.green.50}"
+        },
+        "border": {
+          "$value": "{color.green.200}"
+        },
+        "solid": {
+          "$value": "{color.green.600}"
+        }
+      },
+      "warning": {
+        "fg": {
+          "$value": "{color.amber.700}"
+        },
+        "bg": {
+          "$value": "{color.amber.50}"
+        },
+        "border": {
+          "$value": "{color.amber.200}"
+        },
+        "solid": {
+          "$value": "{color.amber.600}"
+        }
+      },
+      "danger": {
+        "fg": {
+          "$value": "{color.red.700}"
+        },
+        "bg": {
+          "$value": "{color.red.50}"
+        },
+        "border": {
+          "$value": "{color.red.200}"
+        },
+        "solid": {
+          "$value": "{color.red.600}"
+        }
+      },
+      "info": {
+        "fg": {
+          "$value": "{color.blue.700}"
+        },
+        "bg": {
+          "$value": "{color.blue.50}"
+        },
+        "border": {
+          "$value": "{color.blue.200}"
+        },
+        "solid": {
+          "$value": "{color.blue.600}"
+        }
+      }
+    }
+  },
+  "material": {
+    "$description": "Matériau translucide inspiré de Liquid Glass. Remplacé par une surface opaque sous prefers-reduced-transparency.",
+    "glass": {
+      "background": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [1, 0, 0],
+          "alpha": 0.72
+        }
+      },
+      "border": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [1, 0, 0],
+          "alpha": 0.6
+        }
+      },
+      "blur": {
+        "$type": "dimension",
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        }
+      },
+      "saturate": {
+        "$type": "number",
+        "$value": 1.8
+      }
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "sm": {
+      "$value": {
+        "color": {
+          "colorSpace": "oklch",
+          "components": [0.2, 0.02, 265],
+          "alpha": 0.06
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 1,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 2,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "md": {
+      "$value": {
+        "color": {
+          "colorSpace": "oklch",
+          "components": [0.2, 0.02, 265],
+          "alpha": 0.1
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 4,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 12,
+          "unit": "px"
+        },
+        "spread": {
+          "value": -2,
+          "unit": "px"
+        }
+      }
+    },
+    "lg": {
+      "$value": {
+        "color": {
+          "colorSpace": "oklch",
+          "components": [0.2, 0.02, 265],
+          "alpha": 0.14
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 12,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 32,
+          "unit": "px"
+        },
+        "spread": {
+          "value": -4,
+          "unit": "px"
+        }
+      }
+    }
+  }
+}
