@@ -7,7 +7,7 @@ Design tokens for [Kata UI](../../README.md), authored in the [W3C Design Tokens
 | Layer        | Folder           | Purpose                                 | Example                                   |
 | ------------ | ---------------- | --------------------------------------- | ----------------------------------------- |
 | Primitives   | `src/primitives` | Raw values, no intent                   | `color.blue.600`, `space.16`, `radius.md` |
-| Brand themes | `src/themes`     | Map `color.brand.*` to a primitive ramp | `talknote` → violet                       |
+| Brand themes | `src/themes`     | Map `color.brand.*` to a primitive ramp | `uxr` → violet, `talknote` → neutral      |
 | Semantic     | `src/semantic`   | Intent, one file per mode               | `color.bg.surface`, `color.text.muted`    |
 | Density      | `src/density`    | Control sizes per density               | `density.control.height.md`               |
 
