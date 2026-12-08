@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kata UI · Aperçu des tokens</title>
+    <!-- Lancer `pnpm build` puis ouvrir ce fichier dans un navigateur. -->
+    <link rel="stylesheet" href="../dist/css/kata.css" />
+    <style>
+      body {
+        margin: 0;
+        padding: var(--kata-space-32);
+        background: var(--kata-color-bg-canvas);
+        color: var(--kata-color-text-default);
+        font: var(--kata-font-size-base) / var(--kata-line-height-normal) var(--kata-font-family-sans);
+      }
+      h1 { font-size: var(--kata-font-size-3xl); margin: 0 0 var(--kata-space-8); }
+      h2 { font-size: var(--kata-font-size-lg); margin: var(--kata-space-32) 0 var(--kata-space-12); }
+      p { color: var(--kata-color-text-muted); margin: 0; }
+      .bar { display: flex; flex-wrap: wrap; gap: var(--kata-space-12); margin-top: var(--kata-space-16); }
+      label { display: flex; gap: var(--kata-space-8); align-items: center; }
+      select, .btn {
+        height: var(--kata-density-control-height-md);
+        padding-inline: var(--kata-density-control-padding-x-md);
+        border-radius: var(--kata-radius-md);
+        font: inherit;
+      }
+      select { border: var(--kata-border-width-thin) solid var(--kata-color-border-strong); background: var(--kata-color-bg-surface); color: inherit; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--kata-space-12); }
+      .swatch { border: var(--kata-border-width-thin) solid var(--kata-color-border-default); border-radius: var(--kata-radius-lg); overflow: hidden; background: var(--kata-color-bg-surface); }
+      .swatch div { height: 56px; }
+      .swatch code { display: block; padding: var(--kata-space-8); font: var(--kata-font-size-xs) var(--kata-font-family-mono); color: var(--kata-color-text-muted); }
+      .row { display: flex; flex-wrap: wrap; gap: var(--kata-space-12); align-items: center; }
+      .btn { border: 0; cursor: pointer; transition: background var(--kata-motion-duration-fast) var(--kata-motion-easing-standard); }
+      .btn:focus-visible { outline: var(--kata-border-width-thick) solid var(--kata-color-focus-ring); outline-offset: 2px; }
+      .primary { background: var(--kata-color-action-primary); color: var(--kata-color-text-on-action); }
+      .primary:hover { background: var(--kata-color-action-primary-hover); }
+      .secondary { background: var(--kata-color-action-secondary); color: var(--kata-color-text-default); }
+      .secondary:hover { background: var(--kata-color-action-secondary-hover); }
+      .status { padding: var(--kata-space-8) var(--kata-space-12); border-radius: var(--kata-radius-md); border: var(--kata-border-width-thin) solid; }
+      .stage { position: relative; padding: var(--kata-space-40); border-radius: var(--kata-radius-2xl); background: linear-gradient(135deg, var(--kata-color-brand-400), var(--kata-color-status-warning-solid)); }
+      .glass {
+        max-width: 360px; padding: var(--kata-space-24); border-radius: var(--kata-radius-xl);
+        background: var(--kata-material-glass-background);
+        border: var(--kata-border-width-thin) solid var(--kata-material-glass-border);
+        backdrop-filter: blur(var(--kata-material-glass-blur)) saturate(var(--kata-material-glass-saturate));
+        box-shadow: var(--kata-shadow-lg);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Kata UI · Tokens</h1>
+    <p>Change de thème, de mode et de densité : tout est piloté par des attributs sur &lt;html&gt;.</p>
+    <div class="bar">
+      <label>Thème
+        <select data-attr="data-kata-theme"><option value="">Neutre</option><option>talknote</option><option>uxr</option></select>
+      </label>
+      <label>Mode
+        <select data-attr="data-kata-mode"><option value="">Système</option><option>light</option><option>dark</option></select>
+      </label>
+      <label>Densité
+        <select data-attr="data-kata-density"><option value="">Standard</option><option>compact</option><option>comfortable</option></select>
+      </label>
+    </div>
+
+    <h2>Actions</h2>
+    <div class="row">
+      <button class="btn primary" type="button">Action principale</button>
+      <button class="btn secondary" type="button">Action secondaire</button>
+      <a href="https://github.com/Mamatth/kata-ui" style="color: var(--kata-color-text-link)">Lien</a>
+    </div>
+
+    <h2>États</h2>
+    <div class="row" id="status"></div>
+
+    <h2>Couleurs sémantiques</h2>
+    <div class="grid" id="semantic"></div>
+
+    <h2>Marque</h2>
+    <div class="grid" id="brand"></div>
+
+    <h2>Matériau translucide</h2>
+    <div class="stage">
+      <div class="glass">
+        <strong>Panneau en verre</strong>
+        <p>Flou et saturation en tokens. Devient opaque si l'utilisateur réduit la transparence.</p>
+      </div>
+    </div>
+
+    <script type="module">
+      for (const select of document.querySelectorAll("select[data-attr]")) {
+        select.addEventListener("change", () => {
+          const attr = select.dataset.attr;
+          if (select.value) document.documentElement.setAttribute(attr, select.value);
+          else document.documentElement.removeAttribute(attr);
+        });
+      }
+      const swatch = (v) => `<div class="swatch"><div style="background: var(--kata-${v})"></div><code>${v}</code></div>`;
+      document.getElementById("semantic").innerHTML = [
+        "color-bg-canvas", "color-bg-surface", "color-bg-subtle", "color-bg-muted", "color-bg-inverse",
+        "color-text-default", "color-text-muted", "color-border-default", "color-border-strong",
+        "color-action-primary", "color-action-secondary", "color-focus-ring",
+      ].map(swatch).join("");
+      document.getElementById("brand").innerHTML = [50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950]
+        .map((s) => swatch(`color-brand-${s}`)).join("");
+      document.getElementById("status").innerHTML = ["success", "warning", "danger", "info"]
+        .map((s) => `<span class="status" style="background: var(--kata-color-status-${s}-bg); color: var(--kata-color-status-${s}-fg); border-color: var(--kata-color-status-${s}-border)">${s}</span>`)
+        .join("");
+    </script>
+  </body>
+</html>

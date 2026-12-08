@@ -1,0 +1,42 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "color": {
+    "brand": {
+      "50": {
+        "$value": "{color.neutral.50}"
+      },
+      "100": {
+        "$value": "{color.neutral.100}"
+      },
+      "200": {
+        "$value": "{color.neutral.200}"
+      },
+      "300": {
+        "$value": "{color.neutral.300}"
+      },
+      "400": {
+        "$value": "{color.neutral.400}"
+      },
+      "500": {
+        "$value": "{color.neutral.500}"
+      },
+      "600": {
+        "$value": "{color.neutral.600}"
+      },
+      "700": {
+        "$value": "{color.neutral.700}"
+      },
+      "800": {
+        "$value": "{color.neutral.800}"
+      },
+      "900": {
+        "$value": "{color.neutral.900}"
+      },
+      "950": {
+        "$value": "{color.neutral.950}"
+      },
+      "$type": "color",
+      "$description": "Thème TalkNote : identité très neutre, la marque suit la rampe neutre (monochrome)."
+    }
+  }
+}

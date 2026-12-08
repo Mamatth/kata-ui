@@ -1,0 +1,49 @@
+{
+  "name": "@kata-ui/tokens",
+  "version": "0.0.0",
+  "description": "Design tokens de Kata UI au format W3C DTCG 2025.10 : variables CSS, JS typé, thème Tailwind v4.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "files": [
+    "dist",
+    "src",
+    "preview"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/js/tokens.d.ts",
+      "default": "./dist/js/tokens.js"
+    },
+    "./css": "./dist/css/kata.css",
+    "./css/*": "./dist/css/*",
+    "./tailwind.css": "./dist/tailwind/theme.css",
+    "./json/*": "./dist/json/*",
+    "./src/*": "./src/*"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check-contrast.mjs",
+    "generate:palette": "node scripts/generate-palette.mjs"
+  },
+  "devDependencies": {
+    "culori": "^4.0.2",
+    "style-dictionary": "^5.8.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mamatth/kata-ui.git",
+    "directory": "packages/tokens"
+  },
+  "keywords": [
+    "design-tokens",
+    "dtcg",
+    "design-system",
+    "kata-ui"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "density": {
+    "$description": "Densité confortable : écrans tactiles, pages d'accueil.",
+    "control": {
+      "$type": "dimension",
+      "height": {
+        "sm": {
+          "$value": {
+            "value": 32,
+            "unit": "px"
+          }
+        },
+        "md": {
+          "$value": {
+            "value": 40,
+            "unit": "px"
+          }
+        },
+        "lg": {
+          "$value": {
+            "value": 48,
+            "unit": "px"
+          }
+        }
+      },
+      "paddingX": {
+        "sm": {
+          "$value": {
+            "value": 10,
+            "unit": "px"
+          }
+        },
+        "md": {
+          "$value": {
+            "value": 16,
+            "unit": "px"
+          }
+        },
+        "lg": {
+          "$value": {
+            "value": 20,
+            "unit": "px"
+          }
+        }
+      },
+      "gap": {
+        "$value": {
+          "value": 12,
+          "unit": "px"
+        }
+      }
+    }
+  }
+}
